@@ -33,4 +33,17 @@ return {
 			"neovim/nvim-lspconfig",
 		},
 	},
+	{
+		"WhoIsSethDaniel/mason-tool-installer.nvim",
+		opts = {
+			ensure_installed = {
+				"prettier", -- prettier formatter
+				"stylua", -- lua formatter
+				"eslint_d",
+			},
+		},
+		dependencies = {
+			"williamboman/mason.nvim",
+		},
+	},
 }
